@@ -1,0 +1,11 @@
+# original source inputs (kept locally, not part of the site)
+_font_raw/
+_site_raw/
+
+# OS / editor junk
+.DS_Store
+*.log
+Thumbs.db
+
+# temp diagnostic renders
+_*.html
