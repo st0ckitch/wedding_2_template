@@ -179,9 +179,9 @@ body.loaded .loader-bar{transition:transform 1s .1s var(--ease); transform:scale
   animation:kenburns 30s ease-in-out infinite alternate}
 .hero__scrim{position:absolute; inset:0; z-index:-2; pointer-events:none;
   background:
-    radial-gradient(66% 52% at 50% 45%, rgba(10,7,5,.66) 0%, rgba(10,7,5,0) 74%),   /* darken behind the names */
-    radial-gradient(120% 90% at 50% 8%, rgba(16,12,10,.74) 0%, rgba(16,12,10,0) 42%),
-    linear-gradient(180deg, rgba(16,12,10,.62) 0%, rgba(16,12,10,.16) 26%, rgba(16,12,10,.32) 58%, rgba(16,12,10,.95) 100%);}
+    radial-gradient(76% 62% at 50% 47%, rgba(8,6,4,.72) 0%, rgba(8,6,4,0) 76%),   /* deeper veil behind the names (readable over bright silhouette sky) */
+    radial-gradient(120% 95% at 50% 6%, rgba(14,10,8,.80) 0%, rgba(14,10,8,0) 46%),
+    linear-gradient(180deg, rgba(14,10,8,.66) 0%, rgba(14,10,8,.22) 28%, rgba(14,10,8,.34) 60%, rgba(14,10,8,.96) 100%);}
 .hero__grain{position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.5; mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");}
 #ember{position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none}
@@ -476,7 +476,7 @@ body.loaded .loader-bar{transition:transform 1s .1s var(--ease); transform:scale
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
   <div class="hero__media" id="heroMedia">
-    <img src="https://images.unsplash.com/photo-1761762503740-968a7deb9ff7?w=2400&q=85" alt="The Greater Caucasus mountains above Mtskheta at golden dusk" onerror="this.remove()">
+    <img src="https://images.unsplash.com/photo-1594684199092-e84f8cd802c2?w=2400&q=85" alt="The Greater Caucasus mountains above Mtskheta at golden dusk" onerror="this.remove()">
   </div>
   <div class="hero__scrim"></div>
   <canvas id="ember"></canvas>
